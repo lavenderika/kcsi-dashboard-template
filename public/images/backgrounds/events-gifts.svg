@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="140" viewBox="0 0 220 140" fill="none">
+  <ellipse cx="110" cy="128" rx="70" ry="8" fill="#f5d5c8" opacity="0.7"/>
+  <!-- gift box -->
+  <rect x="78" y="62" width="64" height="52" rx="6" fill="#fb977d"/>
+  <rect x="78" y="48" width="64" height="18" rx="5" fill="#f8c076"/>
+  <rect x="106" y="48" width="8" height="66" fill="#fff" opacity="0.55"/>
+  <rect x="78" y="70" width="64" height="8" fill="#fff" opacity="0.35"/>
+  <path d="M110 48c-10-16-28-14-28 0 8-4 18-4 28 0z" fill="#46caeb"/>
+  <path d="M110 48c10-16 28-14 28 0-8-4-18-4-28 0z" fill="#0085db"/>
+  <!-- envelope left -->
+  <rect x="18" y="78" width="52" height="36" rx="4" fill="#fff"/>
+  <path d="M18 82l26 18 26-18" stroke="#fb977d" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <rect x="18" y="78" width="52" height="36" rx="4" stroke="#f0c4b4" stroke-width="2" fill="none"/>
+  <!-- envelope right -->
+  <rect x="150" y="72" width="52" height="36" rx="4" fill="#fff"/>
+  <path d="M150 76l26 18 26-18" stroke="#46caeb" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <rect x="150" y="72" width="52" height="36" rx="4" stroke="#c9e8f2" stroke-width="2" fill="none"/>
+  <!-- small gift -->
+  <rect x="164" y="40" width="28" height="24" rx="4" fill="#4bd08b"/>
+  <rect x="164" y="34" width="28" height="10" rx="3" fill="#0085db"/>
+  <rect x="176" y="34" width="4" height="30" fill="#fff" opacity="0.55"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" role="img" aria-label="KCSI">
+  <!-- Dark-surface icon (light greens / white) -->
+  <rect width="96" height="96" rx="22" fill="#243447"/>
+  <g transform="translate(48,52)">
+    <text
+      text-anchor="middle"
+      font-family="Arial Black, Helvetica Neue, Arial, sans-serif"
+      font-size="28"
+      font-weight="900"
+      font-style="italic"
+      letter-spacing="-1.8"
+    >
+      <tspan fill="#F3F7F4">K</tspan><tspan fill="#A8C4B4">C</tspan><tspan fill="#A8C4B4">S</tspan><tspan fill="#F3F7F4">I</tspan>
+    </text>
+  </g>
+</svg>

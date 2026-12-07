@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+.MuiTypography-root, .MuiListSubheader-root, .MuiChip-label {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+a,
+a:hover,
+a:focus,
+a:active,
+a:visited {
+    text-decoration: none !important;
+}
+
+.hoverCard {
+    transition: 0.1s ease-in;
+}
+
+.hoverCard:hover {
+    scale: 1.01;
+}
+
+.slick-prev,
+.slick-next {
+    z-index: 1;
+    width: 34px;
+    height: 34px;
+}
+
+.slick-prev {
+    left: 12px;
+}
+
+.slick-next {
+    right: 12px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    color: #111c2d;
+    font-size: 28px;
+    opacity: 0.55;
+}
+
+.centerThumb .slick-slide {
+    opacity: 0.55;
+}
+
+.centerThumb .slick-center {
+    opacity: 1;
+}
+
+.centerThumb .slick-center [data-thumb] {
+    outline: 2px solid #111c2d;
+    outline-offset: 0;
+}
